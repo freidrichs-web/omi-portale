@@ -1,0 +1,42 @@
+name: Promemoria fornitura NTN
+
+# Le compravendite per comune (NTN) e le microzone arrivano solo dalle forniture dell'area riservata
+# dell'Agenzia delle Entrate, che richiedono il tuo accesso (SPID/CIE): non si possono scaricare in automatico.
+# Il primo di ogni mese, da aprile in poi, se manca l'anno precedente (dati/ntn/ntn_AAAA.csv) apre una issue
+# di promemoria, una sola per anno.
+on:
+  schedule:
+    - cron: "23 7 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  promemoria:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Controlla e avvisa
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ANNO=$(( $(date -u +%Y) - 1 ))
+          MESE=$(date -u +%-m)
+          if [ "$MESE" -lt 4 ] || [ -f "dati/ntn/ntn_${ANNO}.csv" ]; then
+            echo "Niente da fare (anno ${ANNO}, mese ${MESE})"
+            exit 0
+          fi
+          TITOLO="Scaricare la fornitura OMI/NTN ${ANNO}"
+          if gh issue list --repo "${{ github.repository }}" --state all --search "\"${TITOLO}\" in:title" --json number --jq 'length' | grep -qv '^0$'; then
+            echo "Promemoria già aperto"
+            exit 0
+          fi
+          gh issue create --repo "${{ github.repository }}" --title "${TITOLO}" --body "Mancano le compravendite per comune (NTN) del ${ANNO}.
+
+          1. Entra nell'area riservata dell'Agenzia delle Entrate (SPID o CIE).
+          2. Servizi dell'Osservatorio del Mercato Immobiliare → forniture dati OMI: scarica i volumi di compravendita (NTN) del ${ANNO} e, se c'è, la fornitura dell'ultimo semestre (quotazioni e zone, per microzone e confini ufficiali).
+          3. Converti gli zip con \`python importa_forniture.py CARTELLA\` (gli zip non vanno caricati nel repository).
+
+          Se l'Agenzia non ha ancora pubblicato il ${ANNO}, lascia aperta la issue e riprova più avanti."

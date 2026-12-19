@@ -156,6 +156,35 @@ def zone_comune(codcom: str) -> list[dict]:
         return []
 
 
+def riporta_microzone(sem: str, corpo: list[list[str]]) -> None:
+    """Le microzone catastali (DPR 138/1998) le fissano i Comuni e non cambiano quasi mai, ma il servizio
+    pubblico non le dà: arrivano solo dalle forniture ufficiali. Per un semestre scaricato dal servizio
+    si riprende la microzona di ogni zona (comune + codice zona) dall'ultimo semestre che ce l'ha.
+    Le zone nuove restano vuote fino alla prossima fornitura."""
+    i_mz, i_cat, i_zona = COLONNE.index("microzona"), COLONNE.index("codice_catastale"), COLONNE.index("zona")
+    if any(r[i_mz] for r in corpo):
+        return  # semestre già con le microzone ufficiali
+    mappa: dict[tuple[str, str], str] = {}
+    for f in sorted((DATI / "quotazioni").glob("OMI_*.csv.gz"), reverse=True):
+        if f.stem.split("_")[1].split(".")[0] >= sem:
+            continue
+        with gzip.open(f, "rt", encoding="utf-8", newline="") as g:
+            for r in csv.DictReader(g):
+                if r.get("microzona"):
+                    mappa.setdefault((r["codice_catastale"], r["zona"]), r["microzona"])
+        if mappa:
+            break  # basta il semestre più recente con le microzone
+    if not mappa:
+        return
+    trovate = 0
+    for r in corpo:
+        mz = mappa.get((r[i_cat], r[i_zona]))
+        if mz:
+            r[i_mz] = mz
+            trovate += 1
+    print(f"semestre {sem}: microzona riportata su {trovate}/{len(corpo)} righe", flush=True)
+
+
 def lavora_semestre(sem: str, destinazioni: str, comuni: list[dict], zone: dict, istat: dict) -> bool:
     """Ritorna True se il semestre è completo."""
     LAVORO.mkdir(exist_ok=True)
@@ -204,6 +233,7 @@ def lavora_semestre(sem: str, destinazioni: str, comuni: list[dict], zone: dict,
     with parziale.open(encoding="utf-8", newline="") as f:
         righe = list(csv.reader(f))
     corpo = sorted((r for r in righe[1:] if r != COLONNE), key=lambda r: (r[1], r[5], r[9], r[10], r[11]))
+    riporta_microzone(sem, corpo)
     buf = io.StringIO(); cw = csv.writer(buf); cw.writerow(COLONNE); cw.writerows(corpo)
     with gzip.open(dest, "wt", encoding="utf-8", newline="", compresslevel=9) as g:
         g.write(buf.getvalue())

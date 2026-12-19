@@ -25,6 +25,8 @@ Valori di compravendita in €/m², di locazione in €/m² al mese. Superficie:
 - **Storico e forniture**: `python importa_forniture.py CARTELLA` converte gli zip delle forniture OMI (quotazioni, zone) e NTN scaricati dall'area riservata dell'Agenzia. Gli zip non vanno caricati nel repository.
 Il workflow `omi.yml` controlla ogni giorno a marzo, aprile, settembre e ottobre (i mesi in cui l'Agenzia pubblica i semestri) e una volta a settimana negli altri mesi.
 - I perimetri del semestre della fornitura (`dati/perimetri/fornitura.json`) non vengono richiesti al servizio.
+- **Microzone**: il servizio pubblico non le dà. Per i semestri scaricati in automatico la colonna `microzona` viene ripresa, zona per zona (comune + codice zona), dall'ultimo semestre che la contiene: le microzone catastali le fissano i Comuni e cambiano quasi mai. Le zone nuove restano vuote fino alla fornitura successiva.
+- **Promemoria NTN**: le compravendite per comune escono solo con le forniture dell'area riservata (serve il tuo accesso). Il workflow `promemoria_ntn.yml`, il primo di ogni mese da aprile, apre una issue se manca l'anno precedente.
 
 ## Comuni ad alta tensione abitativa (canone concordato)
 
