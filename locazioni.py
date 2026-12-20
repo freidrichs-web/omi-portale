@@ -33,7 +33,7 @@ import requests
 H = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/124 Safari/537.36"}
 MIT_PAGINA = "https://www.mit.gov.it/node/2255"
 LAZIO_PDF = "https://regione.lazio.it/sites/default/files/documentazione/CAS_DGR_87_13_11_2003_CIPE.pdf"
-COMUNI = "https://raw.githubusercontent.com/addisfederico-web/istat-portale/main/dati/comuni/comuni_italiani.csv"
+COMUNI = "https://raw.githubusercontent.com/freidrichs-web/istat-portale/main/dati/comuni/comuni_italiani.csv"
 OUT = Path("dati") / "locazioni"
 
 # intestazioni dell'allegato A -> regione Istat
