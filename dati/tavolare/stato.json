@@ -1,0 +1,177 @@
+{
+ "2018_BOLZANO": {
+  "url": "https://www1.agenziaentrate.gov.it/mt/osservatorio/statistiche-regionali/2018/SR2018_FP_Bolzano.pdf",
+  "sha256": "6c7e27d795453315cd8f8a55b51d3b4b35b6a1b4357914853556a8adad3f081d",
+  "anno_dati": 2017,
+  "righe": 9,
+  "aggiornato": "2026-12-21"
+ },
+ "2018_TRENTO": {
+  "url": "https://www1.agenziaentrate.gov.it/mt/osservatorio/statistiche-regionali/2018/SR2018_FP_Trento.pdf",
+  "sha256": "e9f56fcc3cad0e7f7f0d689ed751d721ed0c95c25def51d7d3f25445e7dd65fe",
+  "anno_dati": 2017,
+  "righe": 17,
+  "aggiornato": "2026-12-21"
+ },
+ "2019_BOLZANO": {
+  "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/1208824/SR2019_FP_Bolzano.pdf/fb0e33d9-32df-06ec-b222-62b78f67dc79?t=1559650232200",
+  "sha256": "0fbc3ae49f2fde58049bc4fa17f915cb6f78752e53490f2397dd50b356626738",
+  "anno_dati": 2018,
+  "righe": 9,
+  "aggiornato": "2026-12-21"
+ },
+ "2019_TRENTO": {
+  "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/1208824/SR2019_FP_Trento.pdf/0c19b73d-8c34-eac7-461e-1b748da83079?t=1559650234449",
+  "sha256": "5029c1fa43755b5efd1cd0805dd3adf46be7b5b690b1f565312a757b1708069f",
+  "anno_dati": 2018,
+  "righe": 17,
+  "aggiornato": "2026-12-21"
+ },
+ "2020_BOLZANO": {
+  "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/2555996/SR2020_FP_Bolzano.pdf/b8f928e4-a899-1d90-86b0-3a97bf851554?t=1592562425845",
+  "sha256": "8946403f5dd5fb2fd51bdfa27360034eda0064b6a16157f6f377d2590a63e9f6",
+  "anno_dati": 2019,
+  "righe": 9,
+  "aggiornato": "2026-12-21"
+ },
+ "2020_FVG": {
+  "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/2555996/SR2020_FriuliVeneziaGiulia_20200910.pdf/01087757-5824-55d0-825e-16b88a71f2aa?t=1599758704343",
+  "sha256": "d9a131d8e943e429750b65c19286c914b6936298bd290fc90484e4a9c2feb284",
+  "anno_dati": 2019,
+  "righe": 4,
+  "aggiornato": "2026-12-21"
+ },
+ "2020_TRENTO": {
+  "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/2555996/SR2020_FP_Trento.pdf/80c20b92-a8bd-a640-9972-0f20d39c1446?t=1592562409627",
+  "sha256": "8cc1954a63464ce7a27aeaf9129e84fb59e64c4aa0c3a088d10a75e0e5242c69",
+  "anno_dati": 2019,
+  "righe": 17,
+  "aggiornato": "2026-12-21"
+ },
+ "2021_BOLZANO": {
+  "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/3532374/SR2021_Bolzano_FP.pdf/31bd475b-4f4c-f023-9474-fd425fabca0e",
+  "sha256": "5279ba2c7c696b7972d8b3b99c0b0436a0dbd51c2654bba1a85b29697d06ee47",
+  "anno_dati": 2020,
+  "righe": 9,
+  "aggiornato": "2026-12-21"
+ },
+ "2021_FVG": {
+  "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/3532374/SR2021_Friuli_Venezia_Giulia.pdf/3bdc152c-4be2-9b21-27d0-5c4c69effa17",
+  "sha256": "b8ea480f0a73f7ab06acadf35f9d69a60a5a2591d8b746b2b43201bd881ae0f2",
+  "anno_dati": 2020,
+  "righe": 4,
+  "aggiornato": "2026-12-21"
+ },
+ "2021_TRENTO": {
+  "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/3532374/SR2021_Trento_FP.pdf/f4e96e07-75ea-7d2d-4ecf-42aa6994f3bd",
+  "sha256": "da715ee2ac04a8e650c5c2dc51b6bd599eb42515c0fcd69706caa2d80fab41bc",
+  "anno_dati": 2020,
+  "righe": 17,
+  "aggiornato": "2026-12-21"
+ },
+ "2022_BOLZANO": {
+  "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/4504990/SR2022_Bolzano_FP.pdf/6b3cd339-0cfb-0d0a-65b9-17ed76a51fdd",
+  "sha256": "5900bcecc0b59e71c37271641f4fd9d84b40301a60be457be975de1f011b1bd6",
+  "anno_dati": 2021,
+  "righe": 9,
+  "aggiornato": "2026-12-21"
+ },
+ "2022_FVG": {
+  "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/4504990/SR2022_FriuliVeneziaGiulia.pdf/cf40182a-f96a-3adc-5599-9aeacb3d8f82",
+  "sha256": "b32e5b368bd88d55644d16af474d2ad2c5f15c2920c329e3b184b0b0db48241a",
+  "anno_dati": 2021,
+  "righe": 4,
+  "aggiornato": "2026-12-21"
+ },
+ "2022_TRENTO": {
+  "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/4504990/SR2022_Trento_FP.pdf/0645e798-be5d-6abd-bc19-29af2804e3b3",
+  "sha256": "d3792dec9efcf813b70c25fd9ed5dae9a2fe4db11f00b6d7b704357b34116593",
+  "anno_dati": 2021,
+  "righe": 17,
+  "aggiornato": "2026-12-21"
+ },
+ "2023_BOLZANO": {
+  "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/5340519/SR2023_Bolzano_FP.pdf/360ec270-5e56-7f9c-2dbd-b18ee96a3501",
+  "sha256": "6f90c9b50d463fcbb7ccaffd4351640d81a606cd114f7e04dffacc9b76bec301",
+  "anno_dati": 2022,
+  "righe": 9,
+  "aggiornato": "2026-12-21"
+ },
+ "2023_FVG": {
+  "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/5340519/SR2023_Friuli_Venezia_Giulia.pdf/ce24af87-9430-45c5-ed52-a661c12a9727",
+  "sha256": "c492b98d1afadecebde7a11f6678b988d92df7924b0a71696b7f9e22272d2e69",
+  "anno_dati": 2022,
+  "righe": 4,
+  "aggiornato": "2026-12-21"
+ },
+ "2023_TRENTO": {
+  "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/5340519/SR2023_Trento_FP.pdf/a99bc950-a5a9-cc5f-7110-45cf19d453a4",
+  "sha256": "28f5609f8fd85f12da5471a4b86035ff30f4542f0850d234f6ad566ccc7a11ea",
+  "anno_dati": 2022,
+  "righe": 17,
+  "aggiornato": "2026-12-21"
+ },
+ "2024_BOLZANO": {
+  "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/6198423/SR2024_Bolzano_FP.pdf/eae8b209-806d-fd8d-70aa-905e0362a2ed",
+  "sha256": "c261f339eb84a48de01f886b5d353c7ccb65873b683f0e0387f93a6c1631f7cc",
+  "anno_dati": 2023,
+  "righe": 9,
+  "aggiornato": "2026-12-21"
+ },
+ "2024_FVG": {
+  "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/6198423/SR2024_Friuli_Venezia_Giulia.pdf/806e63b4-0bff-57d2-ec41-0037228a53bb",
+  "sha256": "01d648d1eb97a6b7c7849a919e7c84ed83ad9e00269b229e8e222d73ba51f8e8",
+  "anno_dati": 2023,
+  "righe": 4,
+  "aggiornato": "2026-12-21"
+ },
+ "2024_TRENTO": {
+  "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/6198423/SR2024_Trento_FP.pdf/0782f756-a3be-c9ec-8553-ba7e8f4f22ca",
+  "sha256": "4cc1ca86da1289ebcef7f342c7d2ad10328ee51ddaf53969e190f7d13f53c9ca",
+  "anno_dati": 2023,
+  "righe": 17,
+  "aggiornato": "2026-12-21"
+ },
+ "2025_BOLZANO": {
+  "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/9121062/SR2025_Bolzano_FP_Corretto.pdf/e08b7575-d1c8-1b25-c25d-4aaeb83d20ee?t=1759929839731",
+  "sha256": "995bbfda9467d753f09230af3508f1ff0f8dead2970073b75a897e6d22b5bb32",
+  "anno_dati": 2024,
+  "righe": 9,
+  "aggiornato": "2026-12-21"
+ },
+ "2025_FVG": {
+  "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/9121062/SR2025_FriuliVeneziaGiulia.pdf/5bb16847-328c-0a57-8286-469fb20920f2?t=1749122264014",
+  "sha256": "642185610b4ff47002b0c85d9714b46872a72a98a91a3b571175dc58e5c3b89d",
+  "anno_dati": 2024,
+  "righe": 4,
+  "aggiornato": "2026-12-21"
+ },
+ "2025_TRENTO": {
+  "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/9121062/SR2025_Trento_FP_Corretto.pdf/8b726808-610b-60ac-ac13-867b1578f4bd?t=1759929843723",
+  "sha256": "0b3be3bf301ce1151c521ed51834145ab16c2a022329bee09a6da3df48ad2247",
+  "anno_dati": 2024,
+  "righe": 17,
+  "aggiornato": "2026-12-21"
+ },
+ "2026_BOLZANO": {
+  "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10101383/SR2026_FP_BOLZANO.pdf/fb5672ed-322b-b528-313b-edd9742cc4d4?t=1780658582064",
+  "sha256": "41e1ef83c82b2172ee7d5ce9aeacc1e2d0b083ea1fd711929194dde975a8c607",
+  "anno_dati": 2025,
+  "righe": 9,
+  "aggiornato": "2026-12-21"
+ },
+ "2026_FVG": {
+  "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10101383/SR2026_FRIULI-VENEZIA_GIULIA.pdf/b6b583eb-dc7d-5815-f97b-be67c2ebb753?t=1780658586070",
+  "sha256": "909670fbab39923a3bc47cbc875c7a88d14012fa5bacb281f7c3ae98e1462c82",
+  "anno_dati": 2025,
+  "righe": 4,
+  "aggiornato": "2026-12-21"
+ },
+ "2026_TRENTO": {
+  "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10101383/SR2026_FP_TRENTO.pdf/f56e3584-0787-bb3e-fff4-73c896d71cb3?t=1780658584083",
+  "sha256": "2a81a1bee38940d00956496011447122828b23868b764b2584f74ce1157d8e4d",
+  "anno_dati": 2025,
+  "righe": 16,
+  "aggiornato": "2026-12-21"
+ }
+}
