@@ -47,7 +47,9 @@ from pathlib import Path
 import requests
 
 BASE = "https://www1.agenziaentrate.gov.it/servizi/geopoi_omi"
-ISTAT_COMUNI = "https://www.istat.it/storage/codici-unita-amministrative/Elenco-comuni-italiani.csv"
+# Istat aggiorna solo l'xlsx; il csv allo stesso indirizzo è fermo (niente riforma della Sardegna 2025)
+ISTAT_COMUNI = "https://www.istat.it/storage/codici-unita-amministrative/Elenco-comuni-italiani.xlsx"
+ISTAT_COMUNI_CSV = "https://www.istat.it/storage/codici-unita-amministrative/Elenco-comuni-italiani.csv"
 UA = "Mozilla/5.0 (X11; Linux x86_64) dati-omi/1.0 (raccolta quotazioni OMI CC-BY)"
 PAUSA = float(os.environ.get("PAUSA", "0.7"))
 WORKER = int(os.environ.get("WORKER", "2"))
@@ -127,13 +129,22 @@ def parse_tabella(html: str) -> list[list[str]]:
 
 def mappa_istat() -> dict[str, str]:
     """codice catastale (Belfiore) -> codice Istat a 6 cifre."""
-    r = requests.get(ISTAT_COMUNI, headers={"User-Agent": UA}, timeout=120)
-    r.raise_for_status()
-    righe = list(csv.reader(io.StringIO(r.content.decode("cp1252")), delimiter=";"))
+    try:
+        from openpyxl import load_workbook
+        r = requests.get(ISTAT_COMUNI, headers={"User-Agent": UA}, timeout=120)
+        r.raise_for_status()
+        ws = load_workbook(io.BytesIO(r.content), read_only=True, data_only=True).worksheets[0]
+        righe = [["" if v is None else str(v) for v in row] for row in ws.iter_rows(values_only=True)]
+        righe = righe[next(n for n, x in enumerate(righe) if any(c.lower().startswith("codice regione") for c in x)):]
+    except Exception as e:
+        print(f"  elenco comuni xlsx non disponibile ({str(e)[:80]}), uso il csv")
+        r = requests.get(ISTAT_COMUNI_CSV, headers={"User-Agent": UA}, timeout=120)
+        r.raise_for_status()
+        righe = list(csv.reader(io.StringIO(r.content.decode("cp1252")), delimiter=";"))
     h = [x.replace("\n", " ").lower() for x in righe[0]]
     i_ist = next(i for i, x in enumerate(h) if "codice comune formato alfanumerico" in x)
     i_bel = next(i for i, x in enumerate(h) if "catastale" in x)
-    return {r[i_bel].strip(): r[i_ist].strip() for r in righe[1:] if len(r) > i_bel}
+    return {r[i_bel].strip(): r[i_ist].strip().zfill(6) for r in righe[1:] if len(r) > i_bel and r[i_bel].strip()}
 
 
 def elenco_comuni() -> list[dict]:

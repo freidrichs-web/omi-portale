@@ -61,3 +61,14 @@ Il rendimento è lordo: non considera imposte, spese condominiali, manutenzione 
 | `dati/statistiche_catastali/<anno>/*.csv` | Tabelle delle Statistiche catastali (Agenzia delle Entrate - OMI): stock di immobili per categoria catastale (abitazioni, box, negozi, uffici...), numero, consistenza, superficie e rendita, per provincia e regione. Un foglio Excel = un CSV. Dal 2006 |
 
 Aggiornamento mensile (workflow `statistiche_catastali.yml`): ogni nuova edizione annuale viene scaricata e convertita.
+
+## Compravendite nei comuni con il catasto tavolare
+
+Nelle province di Trento e Bolzano e in 43 comuni del Friuli-Venezia Giulia (Trieste, gran parte di Gorizia, alcuni comuni di Udine) vale il sistema tavolare: l'Agenzia delle Entrate non ha le note di trascrizione e questi comuni non sono in `dati/ntn`. L'OMI pubblica i loro dati una volta all'anno, solo per il residenziale, nelle Statistiche regionali. `tavolare.py` (workflow mensile, rielabora un PDF solo se cambia) li legge dai PDF dal 2017.
+
+| File | Contenuto |
+|---|---|
+| `dati/tavolare/trento_bolzano_macroaree.csv` | Trento e Bolzano: N IMM (unità compravendute, abitazioni e pertinenze, non normalizzate: circa il doppio dell'NTN delle sole abitazioni) e quotazione media €/m² per macroarea, capoluogo e intera provincia (`tipo`), dai Focus provinciali |
+| `dati/tavolare/fvg_province.csv` | Friuli-Venezia Giulia: NTN per provincia (tavolare compreso), variazione annua, superficie media (STN) e NTN per classi di superficie, dalle Statistiche regionali |
+
+`anno` è l'anno dei dati (la pubblicazione esce l'anno dopo).
