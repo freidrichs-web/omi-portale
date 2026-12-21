@@ -64,7 +64,7 @@ Aggiornamento mensile (workflow `statistiche_catastali.yml`): ogni nuova edizion
 
 ## Compravendite nei comuni con il catasto tavolare
 
-Nelle province di Trento e Bolzano e in 43 comuni del Friuli-Venezia Giulia (Trieste, gran parte di Gorizia, alcuni comuni di Udine) vale il sistema tavolare: l'Agenzia delle Entrate non ha le note di trascrizione e questi comuni non sono in `dati/ntn`. L'OMI pubblica i loro dati una volta all'anno, solo per il residenziale, nelle Statistiche regionali. `tavolare.py` (workflow mensile, rielabora un PDF solo se cambia) li legge dai PDF dal 2017.
+Nelle province di Trento e Bolzano e in 43 comuni del Friuli-Venezia Giulia (Trieste, gran parte di Gorizia, alcuni comuni di Udine) vale il sistema tavolare: l'Agenzia delle Entrate non ha le note di trascrizione e questi comuni non sono in `dati/ntn`. L'OMI pubblica i loro dati una volta all'anno, solo per il residenziale, nelle Statistiche regionali. `tavolare.py` (workflow mensile, rielabora un PDF solo se cambia) li legge dai PDF dal 2017. Per il Friuli-Venezia Giulia ci sono i dati dal 2016: per il 2016 mancano le classi di superficie (il PDF usa classi diverse), e per il 2018 le tabelle del PDF sono immagini, quindi i valori sono trascritti a mano in `tavolare.py` (`FVG_TRASCRITTI`) e segnati con `trascritto_a_mano` in `stato.json`.
 
 | File | Contenuto |
 |---|---|

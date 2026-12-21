@@ -173,5 +173,27 @@
   "anno_dati": 2025,
   "righe": 16,
   "aggiornato": "2026-12-21"
+ },
+ "2017_FVG": {
+  "url": "https://www1.agenziaentrate.gov.it/mt/osservatorio/statistiche-regionali/SR_2017_friuliveneziagiulia.pdf",
+  "sha256": "38cd894efbcda8e01e994730d2f3d9587a808a24bed519cb7e08e49d7989f034",
+  "anno_dati": 2016,
+  "righe": 4,
+  "aggiornato": "2026-12-21"
+ },
+ "2018_FVG": {
+  "url": "https://www1.agenziaentrate.gov.it/mt/osservatorio/statistiche-regionali/2018/SR2018_FriuliVeneziaGiulia.pdf",
+  "sha256": "afddcc2e1992dc718d3da6d64844e902a2ec2cf937ef9829229279de45671766",
+  "anno_dati": 2017,
+  "righe": 4,
+  "aggiornato": "2026-12-21"
+ },
+ "2019_FVG": {
+  "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/1208824/SR2019_FVG.pdf/a248e955-5230-1f0b-3d5f-2df241303eac?t=1559649708319",
+  "sha256": "fcbb9c58f697960f66c0259ab2215d032d53a107ca1aca8e7dec9983046ab01b",
+  "anno_dati": 2018,
+  "righe": 4,
+  "aggiornato": "2026-12-21",
+  "trascritto_a_mano": true
  }
 }
